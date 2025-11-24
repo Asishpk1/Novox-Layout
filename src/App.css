@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+@media(max-width:700px){
+  .login{
+    width: 90% !important;
+  }
+}
+
+.active{
+  background-color: rgb(101, 143, 202) !important;
+  color: white !important;
+}
